@@ -1,15 +1,12 @@
 # Banking With Billy
 
-**24/7 Live Financial News, Stock Analysis, and Broadcast Radio.**
+**24/7 Live Financial News, Market Analysis, Radio, and Open Research.**
 
-Welcome to the central Banking With Billy GitHub repository and public Markdown article archive.
+### The Banking With Billy GitHub Ecosystem
 
-## Live Network & Links
-- **Website:** https://bankingwithbilly.com
-- **Live Radio (LiveOnlineRadio):** https://liveonlineradio.net/banking-with-billy-radio
-- **Live Radio (Get Me Radio):** https://www.getmeradio.com/stations/bankingwithbilly-12788/
-- **Dev.to Articles:** https://dev.to/billyofyoutube
-- **Nostr Profile:** https://nostr.com/profile/874476e6222ec1217e747d8ee839635a71338a13ca62eea8bbecd6cdce0fcfeb
-
-## Automated Article Archive
-New stories from Banking With Billy are archived automatically in [`articles/`](./articles/) at **7:00 AM, 10:00 AM, 1:00 PM, 4:00 PM, and 7:00 PM Central (America/Chicago)**.
+- **News — [Banking-With-Billy-News](https://github.com/BankingWithBilly/Banking-With-Billy-News)**  
+  What Banking With Billy reports: Markets, Stocks, Crypto, Economy, AI, Quantum Computing, Banking, Breaking News, and Daily Recaps.
+- **Labs — [Banking-With-Billy-Labs](https://github.com/BankingWithBilly/Banking-With-Billy-Labs)**  
+  What Billy builds and researches: Public Research Papers and Open Source Codes.
+- **Links — [Banking-With-Billy-Links](https://github.com/BankingWithBilly/Banking-With-Billy-Links)**  
+  Where people find everything: Live Streams, Video Platforms, Podcasts, Radio Streams, Social Media, News Site, Labs, Contact, and About.
